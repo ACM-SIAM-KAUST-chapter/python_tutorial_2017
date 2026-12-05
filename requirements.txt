@@ -45,7 +45,7 @@ singledispatch==3.4.0.3
 six==1.10.0
 terminado==0.6
 testpath==0.3
-tornado==4.4.2
+tornado==6.6.1
 traitlets==4.3.1
 wcwidth==0.1.7
 widgetsnbextension==1.2.6
