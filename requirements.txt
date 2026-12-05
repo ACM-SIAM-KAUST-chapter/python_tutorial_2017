@@ -19,7 +19,7 @@ jsonschema==2.6.0
 jupyter==1.0.0
 jupyter-client==5.0.0
 jupyter-console==5.1.0
-jupyter-core==4.3.0
+jupyter-core==4.11.2
 MarkupSafe==0.23
 memory-profiler==0.43
 mistune>=0.8.1
